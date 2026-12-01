@@ -1,5 +1,4 @@
 tap "homebrew/bundle"
-tap "homebrew/cask"
 tap "homebrew/homebrew-services"
 
 brew "git"
@@ -25,7 +24,7 @@ cask "iterm2"
 cask "visual-studio-code"
 cask "google-chrome"
 cask "slack"
-cask "docker"
+cask "docker-desktop"
 cask "raspberry-pi-imager"
 
 vscode "vscodevim.vim"
