@@ -1,5 +1,6 @@
 tap "homebrew/bundle"
 tap "homebrew/homebrew-services"
+tap "hashicorp/tap"
 
 brew "git"
 brew "curl"
@@ -18,6 +19,7 @@ brew "telnet"
 brew "ffmpeg"
 brew "redis"
 brew "jq"
+brew "hashicorp/tap/terraform"
 
 cask_args appdir: "/Applications"
 cask "iterm2"
